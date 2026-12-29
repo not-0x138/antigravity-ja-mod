@@ -1,5 +1,18 @@
 # Antigravity Japanese Localization Mod
 
+> [!IMPORTANT]
+> **開発終了・アーカイブのお知らせ (2026年12月)**
+>
+> Google Antigravity App（デスクトップ版）は **v2.43.0〜v2.43.1（2026年12月リリース）** にて公式に多言語対応（日本語UI）のロールアウトを開始しました。
+> これに伴い、本Modの役割は完了したため、開発・メンテナンスを終了いたします。これまでご利用いただきありがとうございました。
+>
+> ### 公式の日本語UIへの切り替え方法
+> 1. すでに本Modを適用している場合は、`uninstall.bat` を実行して元の状態へ復元してください。
+> 2. Antigravity App を最新バージョン（v2.43.1以降）へアップデートしてください。
+> 3. アプリの設定画面から **`Settings` > `Appearance` > `Language`** を開き、日本語を選択してください。
+>    - ※公式の多言語対応は段階的ロールアウトのため、環境によってはメニューが表示されるまで時間がかかる場合があります。
+>    - 詳細は [公式リリースノート (Antigravity Changelog)](https://antigravity.google/docs/changelog) をご確認ください。
+
 Google Antigravity 2.0 (Windowsデスクトップ版) のUIを日本語化するパッチModです。
 
 ## 特徴
